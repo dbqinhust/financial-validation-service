@@ -1,25 +1,8 @@
-# Engineering Guidelines
+# Development Guidelines
 
-## Financial calculations
-
-- Use Decimal for monetary calculations.
-- Never silently replace missing values with zero.
-- Reject invalid financial inputs explicitly.
-
-## Development standards
-
-- Use Python type hints.
-- Document public functions.
-- Preserve backward compatibility.
+- Keep the implementation simple.
 - Use only the Python standard library.
-
-## Testing
-
-- Add unit tests for every new feature.
-- Include edge cases and invalid inputs.
-- Do not remove existing tests.
-
-## Git
-
+- Preserve existing functions.
+- Write unit tests for new features.
+- Do not implement functionality beyond the ticket.
 - Do not commit, push or merge changes.
-- Git operations are managed by the workflow.
